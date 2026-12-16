@@ -9,9 +9,9 @@
    '("84d2f9eeb3f82d619ca4bfffe5f157282f4779732f48a5ac1484d94d5ff5b279"
      default))
  '(package-selected-packages
-   '(ace-window amx auctex blacken ccc cdb color-theme-sanityinc-tomorrow
+   '(ace-window amx auctex blacken color-theme-sanityinc-tomorrow
                 company company-coq counsel counsel-projectile
-                csv-mode diminish exec-path-from-shell go-mode htmlize
+                csv-mode ddskk diminish exec-path-from-shell go-mode htmlize
                 ivy magit posframe projectile proof-general
                 python-isort tide typescript-mode visual-regexp
                 visual-regexp-steroids web-mode yaml-mode

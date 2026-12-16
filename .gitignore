@@ -1,9 +1,9 @@
 amx-items
 projectile-frecency.eld
+projects.eld
 auto-save-list/
 straight/
 transient/
 custom.el
 *~
 elpa/
-user-lisp/
