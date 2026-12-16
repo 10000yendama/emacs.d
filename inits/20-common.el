@@ -253,17 +253,9 @@
   (counsel-projectile-mode 1))
 
 ;; input Japanese
-;; ddskk は ~/.emacs.d/user-lisp/ddskk に置いたローカル改造版を使う。
-;; Emacs 31 の user-lisp 機能が load-path と autoload を準備するため、
-;; package.el からは導入しない。ccc/cdb はその依存パッケージ。
-(use-package ccc
-  :ensure t
-  :defer t)
-(use-package cdb
-  :ensure t
-  :defer t)
+;; Use my own fork of ddskk with ACT-JP support
 (use-package ddskk
-  :ensure nil
+  :vc (:url "https://github.com/10000yendama/ddskk.git" :rev :newest)
   :bind (("C-x C-j" . skk-mode)
          ("C-x j" . skk-mode)
          ("C-x t" . skk-tutorial))

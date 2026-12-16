@@ -3,9 +3,9 @@ syntax: regexp
 \.directory$
 ^amx-items$
 ^projectile-frecency\.eld$
+^projects\.eld$
 ^straight/
 ^elpa/
-^user-lisp/
 ^auto-save-list/
 ~$
 #.*#$
