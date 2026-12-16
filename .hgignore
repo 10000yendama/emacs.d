@@ -2,7 +2,10 @@ syntax: regexp
 
 \.directory$
 ^amx-items$
+^projectile-frecency\.eld$
 ^straight/
+^elpa/
+^user-lisp/
 ^auto-save-list/
 ~$
 #.*#$
