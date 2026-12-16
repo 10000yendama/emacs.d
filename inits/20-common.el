@@ -250,7 +250,10 @@
 (use-package counsel-projectile
   :config
   (keymap-set projectile-mode-map "C-c p" 'projectile-command-map)
-  (counsel-projectile-mode 1))
+  (counsel-projectile-mode 1)
+  ;; 新しい Projectile の projectile-search は環境次第で grep に
+  ;; フォールバックするため、C-c p s s は ripgrep を明示的に使う。
+  (keymap-set projectile-command-map "s s" #'counsel-projectile-rg))
 
 ;; input Japanese
 ;; Use my own fork of ddskk with ACT-JP support
