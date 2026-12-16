@@ -1,4 +1,4 @@
-;; linux-common.el
+;;; linux-common.el --- Linux-specific configuration -*- lexical-binding: t; -*-
 
 (when initial-window-system
   (add-hook 'after-init-hook #'init-fontset))

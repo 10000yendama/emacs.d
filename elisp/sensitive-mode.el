@@ -1,4 +1,4 @@
-;;; sensitive-mode.el ---                            -*- lexical-binding: t; -*-
+;;; sensitive-mode.el --- Disable backups for sensitive files -*- lexical-binding: t; -*-
 
 ;; http://anirudhsasikumar.net/blog/2005.01.21.html
 
@@ -8,26 +8,21 @@ It disables backup creation and auto saving.
 With no argument, this command toggles the mode.
 Non-null prefix argument turns on the mode.
 Null prefix argument turns off the mode."
-  ;; The initial value.
-  nil
-  ;; The indicator for the mode line.
-  " Sensitive"
-  ;; The minor mode bindings.
-  nil
-  (if (symbol-value sensitive-mode)
+  :init-value nil
+  :lighter " Sensitive"
+  :keymap nil
+  (if sensitive-mode
       (progn
         ;; disable backups
-        (set (make-local-variable 'backup-inhibited) t)
+        (setq-local backup-inhibited t)
         ;; disable auto-save
-        (if auto-save-default
-            (auto-save-mode -1)))
-
+        (when auto-save-default
+          (auto-save-mode -1)))
     ;; resort to default value of backup-inhibited
     (kill-local-variable 'backup-inhibited)
     ;; resort to default auto save setting
-    (if auto-save-default
-        (auto-save-mode 1))))
+    (when auto-save-default
+      (auto-save-mode 1))))
 
 
 (provide 'sensitive-mode)
-

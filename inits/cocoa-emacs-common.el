@@ -1,4 +1,4 @@
-;; cocoa-emacs-common.el
+;;; cocoa-emacs-common.el --- macOS-specific configuration -*- lexical-binding: t; -*-
 
 ;; font
 (when (window-system)

@@ -1,4 +1,4 @@
-;; windows-common.el
+;;; windows-common.el --- Windows-specific configuration -*- lexical-binding: t; -*-
 
 ;; font
 (when (window-system)
